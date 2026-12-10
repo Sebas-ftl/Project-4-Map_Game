@@ -148,12 +148,19 @@ function initGame() {
             document.getElementById("map"),
             {
                 center: {
-                    lat: 34.2400,
+                    lat: 34.2390,
                     lng: -118.5290
                 },
                 zoom: 17,
                 fullscreenControl: false,
                 streetViewControl: false,
+                zoomControl: false,
+                keyboardShortcuts: false,
+                draggable: false,
+                scrollwheel: false,
+                disableDoubleClickZoom: true,
+                gestureHandeling: "none",
+                disableDefaultUI: true,
                 styles: [
                     {
                         featureType: "all",
