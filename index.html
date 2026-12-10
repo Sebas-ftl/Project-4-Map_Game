@@ -1,7 +1,83 @@
 <!DOCTYPE html>
-<html>
-    <head></head>
-    <body>
-        <h1>CSUN Map Game</h1>
-    </body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSUN Map Challenge</title>
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Scripts Link -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script async
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDAtBu4QygtmtIWM2CX9I6jf2T1gI9kCVs&libraries=geometry&callback=initGame">
+    </script>
+</head>
+
+<body>
+    <!-- Menu GUI: Explains how to play and the goal of the game -->
+    <section class="menuUI">
+        <h1>CSUN Map Challenge</h1>
+        <hr>
+        <p>Can you point out where specific buildings are on the map?</p>
+        <h2>How To play</h2>
+        <p>The game is simple, when you start you will be prompted to find a give location on a map. Hold Right click to move around the map or use the movement arrows at the bottom of the map. When your ready to guess click on the map and submit your guess. The map will show you if your guess was right or where the buildign actually is if not! Best of 5.</p>
+        <button id="startGame" onclick="startGame()">Start Game</button>
+    </section>
+
+    <!-- Game GUI: game state of the site -->
+    <section class="gameUI">
+        <!-- Map Box -->
+        <div id="map"></div>
+
+        <!-- Game Tab -->
+        <div class="sidebar">
+            <h1>CSUN Map Challenge</h1>
+            <hr>
+            <!-- Location Name to find Box -->
+            <h2 id="locationName">
+                Loading...
+            </h2>
+
+            <p>
+                Click where you think this location is on campus.
+            </p>
+
+            <button id="submitGuess" onclick="submitGuessPress()">
+                Submit Guess
+            </button>
+
+            <button id="nextRound" onclick="nextRoundPress()">
+                Next Round
+            </button>
+
+            <hr>
+
+            <div id="results">
+                Waiting for your guess...
+            </div>
+
+            <hr>
+            <button id="playAgainBtn" onclick="playAgain()">
+                Play Again
+            </button>
+            <section id="Stats">
+                <h2>Current Round Stats</h2>
+                <div id="scoreBoard">
+                    <h3>0/5</h3>
+                </div>
+                <div id="gameHistory">
+
+                </div>
+            </section>
+
+        </div>
+
+    </section>
+
+    
+    <script src="script.js"></script>
+
+</body>
 </html>

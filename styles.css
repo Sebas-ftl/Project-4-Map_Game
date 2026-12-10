@@ -1,0 +1,125 @@
+/* Color Pallet */
+/* .
+bg color: #283F3B
+sup color: #556F44
+menu color: #ECE4B7
+inter color: #A5D8FF
+. */
+body {
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+#results {
+    padding: 10px;
+    background: white;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    min-height: 120px;
+}
+
+#gameHistory {
+    padding: 20px;
+}
+
+/* Menu GUI modifications*/
+/* menu design + layout */
+.menuUI {
+    background-color: #ECE4B7;
+    text-align: center;
+    border-radius: 20px;
+    margin: 0 auto;
+    margin-top: 40px;
+    width: 75dvw;
+    padding: 30px;
+}
+
+/* text design */
+.menuUI p {
+    padding-top: 4px;
+    padding-bottom: 12px;
+}
+
+/* buttion design */
+.menuUI button {
+    background-color: #A5D8FF;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 15px;
+    border-radius: 12px;
+}
+/* end menu ui */
+
+/* Game GUI modifications*/
+/* Game design + layout */
+.gameUI {
+    display: flex;
+    margin: 0 auto;
+    width: 95dvw;
+    height: 100vh;
+}
+
+/* sidebar */
+.sidebar {
+    flex: 1;
+
+    padding: 20px;
+
+    background: #ECE4B7;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Map */
+#map {
+    flex: 3;
+}
+
+/* buttons */
+.gameUI button {
+    background-color: #A5D8FF;
+    border-radius: 12px;
+    font-weight: bold;
+}
+/* end game ui */
+
+/* GLobal Styles */
+/* box type */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Hides content */
+.hidden {
+    display: none;
+}
+
+/* bg color */
+html {
+    background-color: #283F3B;
+}
+
+/* title style */
+h1 {
+    color: #cc0000;
+}
+
+/* line design */
+hr {
+    height: 5px;
+    border: none;
+    border-radius: 15px;
+    background-color: #556F44;
+}
+
+/* button */
+button {
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+/* end global styles */
